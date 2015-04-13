@@ -1,22 +1,17 @@
-### Home
-
+## Home:
+___
 ![home](https://dl.dropboxusercontent.com/u/45679066/home-generic.png)
-
 ___
 
-### User
-
+## User:
+___
 ![user](https://dl.dropboxusercontent.com/u/45679066/user-generic.png)
-
 ___
-
-### Developer tools
-
+## Developer tools:
+___
 ![developer-tools](https://dl.dropboxusercontent.com/u/45679066/develop-generic.png)
 ___
-
-### Contribute 
-
+## Contribute:
+___
 ![contribute](https://dl.dropboxusercontent.com/u/45679066/contribute-generic.png)
-
 ___
