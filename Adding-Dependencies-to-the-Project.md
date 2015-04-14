@@ -29,7 +29,8 @@ Next we need to make gulp aware of the dependency by adding it to the function b
             .pipe(gulp.dest(paths.js.dest))
     });
 
-### 3) Make dependency available to some local scope?
+### 3) Import the dependency using ES6 syntax
+
 
     
 
