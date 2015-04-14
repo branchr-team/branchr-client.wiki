@@ -29,9 +29,12 @@ Next we need to make gulp aware of the dependency by adding it to the function b
             .pipe(gulp.dest(paths.js.dest))
     });
 
-### 3) Import the dependency using ES6 syntax
+### 3) Install the new dependency in the project
+
+While still inside of the branchr-client, run `npm install`.
+
+### 4) Import the dependency using ES6 syntax (if appropriate)
 
 
-    
 
 
